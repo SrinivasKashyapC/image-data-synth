@@ -1,0 +1,40 @@
+# Environment & secrets
+.env
+*.env
+
+# Dataset directories (don't commit images)
+sample_images/
+datasets/
+data/
+images/
+
+# Reports (generated at runtime)
+eval_report*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# HuggingFace model cache
+.cache/
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Scratch / temp
+check_models.py
+update_react.py
